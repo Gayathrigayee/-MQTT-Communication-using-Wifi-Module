@@ -19,8 +19,8 @@ To control an electrical device remotely through a cloud platform using MQTT com
 - MQTT Broker / MQTT Service
 
 # Circuit Diagram
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/707cbbff-a867-45bf-92d3-786a3244d2ab" />
+To upload
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/0fbde5c5-05db-4a4a-938f-ceee40cebe91" />
 
 
 # Procedure
@@ -90,7 +90,7 @@ To control an electrical device remotely through a cloud platform using MQTT com
 7. Record the commands and corresponding device states.
 
 # Program
-```c
+```
 #define BLYNK_TEMPLATE_ID "TMPL3FC5OeIaF"
 #define BLYNK_TEMPLATE_NAME "LED Control"
 #define BLYNK_AUTH_TOKEN "YOUR_NEW_AUTH_TOKEN"
@@ -125,10 +125,13 @@ void loop()
 }
 ```
 
-# Output
 
+> **Note:** The above program is written for an **ESP32** using the `WiFi.h` library. Replace the Wi-Fi credentials, MQTT broker address, and MQTT topic with the values used in the laboratory setup.
 
-https://github.com/user-attachments/assets/3767ff62-93f4-467e-82c5-7a1dc9634ca3
+# Observation
+
+<img width="358" height="531" alt="image" src="https://github.com/user-attachments/assets/9ece945c-95be-4b0c-ba31-f937ee01e6ff" />
+<img width="358" height="501" alt="image" src="https://github.com/user-attachments/assets/636a438c-f616-4b81-a4eb-3e769f25dc05" />
 
 
 # Result
